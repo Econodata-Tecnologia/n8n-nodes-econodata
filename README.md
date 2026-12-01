@@ -152,7 +152,8 @@ to npm with provenance.
 
 ### Keeping up with API changes
 
-This node is maintained by Econodata. Every pull request to the API v4 contract (a private repository) that changes an operation this node calls, breaking or not, gets an automatic "affected connectors" comment, and its author updates this node or opens a ticket for it. The operations behind that check are listed by hand in the API repository, so when this node starts calling a new operation, add it there too.
+This node is maintained by Econodata. Every change to the API v4 contract that touches an operation this node
+calls, breaking or not, is flagged automatically to the Econodata team, who update the node.
 
 ## License
 

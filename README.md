@@ -9,8 +9,7 @@ Build `[trigger in your CRM] → [Econodata enriches] → [update the CRM, sheet
 
 ## Prerequisites
 
-- A self-hosted **n8n** instance with community nodes enabled. On n8n Cloud, the node is available only after it is
-  verified by n8n.
+- An **n8n** instance: n8n Cloud, or self-hosted with community nodes enabled. The node is verified by n8n.
 - An **Econodata API key** (`ek_live_...`):
   - **Existing customers:** create one on the [API keys page](https://plat.econodata.com.br/#/integracoes-api)
     of the Econodata platform. For automations, prefer a **read-only** key.
@@ -22,7 +21,7 @@ On self-hosted n8n, go to **Settings → Community nodes → Install**, enter `n
 **Install**. The **Econodata** node then shows up in the node search of the editor. Another option is to run
 `npm install n8n-nodes-econodata` in the n8n folder and restart n8n.
 
-On n8n Cloud, once the node is verified, search for **Econodata** in the nodes panel and install it from there.
+On n8n Cloud, search for **Econodata** in the nodes panel and install it from there.
 
 ## Credentials
 
@@ -150,6 +149,11 @@ npm test
 
 Publishing: run the **Publish (npm)** workflow (`workflow_dispatch`) on `main`. It builds, lints, tests and publishes
 to npm with provenance.
+
+### Keeping up with API changes
+
+This node is maintained by Econodata. Every change to the API v4 contract that touches an operation this node
+calls, breaking or not, is flagged automatically to the Econodata team, who update the node.
 
 ## License
 

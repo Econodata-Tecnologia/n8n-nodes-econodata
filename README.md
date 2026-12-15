@@ -136,7 +136,7 @@ Tested with n8n 2.41. Requires community nodes enabled.
 
 Econodata is a B2B sales intelligence and prospecting platform: [econodata.com.br](https://www.econodata.com.br).
 API keys: [API keys page](https://plat.econodata.com.br/#/integracoes-api) on the platform.
-API v4 documentation (Portuguese): [econodata-tecnologia.github.io/api-v4-docs](https://econodata-tecnologia.github.io/api-v4-docs/).
+API v4 documentation (Portuguese): [www.econodata.com.br/api-docs](https://www.econodata.com.br/api-docs/).
 
 ## Development
 

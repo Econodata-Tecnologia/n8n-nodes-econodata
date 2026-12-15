@@ -14,7 +14,7 @@
     "lgpd"
   ],
   "license": "MIT",
-  "homepage": "https://econodata-tecnologia.github.io/api-v4-docs/",
+  "homepage": "https://www.econodata.com.br/api-docs/",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Econodata-Tecnologia/n8n-nodes-econodata.git"

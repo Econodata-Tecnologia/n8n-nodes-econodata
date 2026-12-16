@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-econodata",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "description": "Enrich your CRM with Brazilian company data in n8n: find companies by CNPJ, name or email and get registration data, contacts and decision makers from the Econodata API.",
   "keywords": [
     "n8n-community-node-package",

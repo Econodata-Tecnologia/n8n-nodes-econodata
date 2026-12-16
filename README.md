@@ -127,6 +127,7 @@ Tested with n8n 2.41. Requires community nodes enabled.
 
 ## Version history
 
+- **1.2.1**: documentation links point to www.econodata.com.br/api-docs.
 - **1.2.0**: English interface; node version 2 with saved search list, Simplify, Return All and Limit, one item per
   company or person.
 - **1.1.0**: public repository and npm provenance.

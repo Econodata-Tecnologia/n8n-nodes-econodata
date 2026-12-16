@@ -7,7 +7,7 @@ const { EconodataApi } = exigir('../dist/credentials/EconodataApi.credentials.js
 const { USER_AGENT } = exigir('../dist/nodes/Econodata/GenericFunctions.js');
 const { homepage } = exigir('../package.json');
 
-const DOCUMENTACAO_PUBLICA = 'https://econodata-tecnologia.github.io/api-v4-docs/';
+const DOCUMENTACAO_PUBLICA = 'https://www.econodata.com.br/api-docs/';
 const CHAVES_DO_CLIENTE = 'https://plat.econodata.com.br/#/integracoes-api';
 const SECAO_CREDENCIAL_DO_README = 'https://github.com/Econodata-Tecnologia/n8n-nodes-econodata#credentials';
 const TRIAL_COM_ORIGEM_N8N = 'https://www.econodata.com.br/api-trial?utm_source=n8n';
